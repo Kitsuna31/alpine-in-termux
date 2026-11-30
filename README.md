@@ -70,7 +70,7 @@ The installer automatically picks the **newest Alpine stable release** for your 
 
 ---
 
-twq1## Usage
+## Usage
 
 Inside Alpine, update the package index and install what you need:
 
