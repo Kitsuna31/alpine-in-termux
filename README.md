@@ -18,6 +18,7 @@ It downloads the latest stable Alpine minirootfs, so there is no version to keep
 - Supports aarch64, arm, x86_64 and i686
 - Checks the download against Alpine's SHA-256 checksum and tries other mirrors if one fails
 - Run a single command without opening a shell: `./startalpine.sh apk update`
+- Fakes the `/proc` files Android blocks, so `top`, `uptime` and similar don't error out
 
 ---
 
@@ -30,9 +31,9 @@ Use Termux from F-Droid or GitHub. The Play Store version is outdated.
    pkg update && pkg upgrade -y
    ```
 
-2. Install package:
+2. Install packages:
    ```
-   pkg install wget proot git tar openssh -y
+   pkg install wget proot git tar -y
    ```
 
 3. Clone the repo:
@@ -78,7 +79,7 @@ ALPINE_BRANCH=v3.22 ALPINE_VERSION=3.22.8 ./installer.sh -y
 
 ```
 chmod -R u+rwX alpine-fs
-rm -rf alpine-fs startalpine.sh
+rm -rf alpine-fs .fake startalpine.sh
 ```
 
 Anything you saved inside Alpine is deleted too. To reinstall, run `./installer.sh` again afterwards.
