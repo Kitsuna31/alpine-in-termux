@@ -27,11 +27,11 @@ termux_bootstrap() {
     fi
 
     log "updating termux packages..."
-    apt-get update
-    DEBIAN_FRONTEND=noninteractive apt-get upgrade -y \
+    pkg update -y
+    DEBIAN_FRONTEND=noninteractive pkg upgrade -y \
         -o Dpkg::Options::="--force-confdef" \
         -o Dpkg::Options::="--force-confold"
-    apt-get install -y libandroid-posix-semaphore wget git proot tar coreutils sed openssh
+    pkg install -y libandroid-posix-semaphore wget git proot tar coreutils sed openssh
 
     tools_ok || { echo "wget/proot/tar still not working, try termux-change-repo"; exit 1; }
 }
