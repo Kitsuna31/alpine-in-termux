@@ -27,12 +27,12 @@ Use Termux from F-Droid or GitHub. The Play Store version is outdated.
 
 1. Update Termux:
    ```
-   apt-get update
+   pkg update && pkg upgrade -y
    ```
 
 2. Install package:
    ```
-   apt-get install wget proot git tar openssh -y
+   pkg install wget proot git tar openssh -y
    ```
 
 3. Clone the repo:
