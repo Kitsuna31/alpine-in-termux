@@ -87,6 +87,4 @@ Anything you saved inside Alpine is deleted too. To reinstall, run `./installer.
 
 ## Credits
 
-Inspired by the ubuntu-in-termux project by **MFDGaming**:
-
-- https://github.com/MFDGaming/ubuntu-in-termux
+<sub>Inspired by [ubuntu-in-termux](https://github.com/MFDGaming/ubuntu-in-termux) by MFDGaming.</sub>
